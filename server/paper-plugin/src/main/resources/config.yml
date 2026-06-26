@@ -1,0 +1,11 @@
+# =============================================
+# AIMinecraft Plugin Configuration
+# =============================================
+
+brain:
+  host: "localhost"
+  port: 8765
+
+bot:
+  name: "AIBot"
+  observe-interval: 2  # seconds

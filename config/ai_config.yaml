@@ -1,0 +1,30 @@
+# =============================================
+# Minecraft Autonomous AI - Configuration
+# =============================================
+
+brain:
+  host: "0.0.0.0"
+  port: 8765
+  observe_interval: 2.0          # seconds between observations
+  max_history: 20                # number of recent actions to keep in context
+
+ollama:
+  base_url: "http://localhost:11434"
+  model: "qwen3:8b"
+  temperature: 0.7
+  max_tokens: 1024
+  timeout: 60                    # seconds
+
+minecraft:
+  bot_name: "AIBot"              # name of the AI player
+  observe_radius_entities: 16    # blocks radius for entity detection
+  observe_radius_blocks: 8       # blocks radius for block scanning
+  action_cooldown: 1.0           # seconds between actions
+
+personality:
+  curiosity: 80
+  patience: 60
+  aggression: 20
+  fear: 40
+  creativity: 70
+  risk_tolerance: 50

@@ -1,0 +1,77 @@
+# =============================================
+# Minecraft Autonomous AI — .gitignore
+# =============================================
+
+# ── Java / Gradle ────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# ── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# ── IDE ──────────────────────────────────────
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# ── OS ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ── Docker ───────────────────────────────────
+docker/ollama_data/
+
+# ── Minecraft Server (test) ──────────────────
+server/test-server/
+*.dat
+*.dat_old
+*.mca
+world/
+logs/
+plugins/*.jar
+cache/
+versions/
+
+# ── Ollama models (large files) ──────────────
+models/
+*.gguf
+*.bin

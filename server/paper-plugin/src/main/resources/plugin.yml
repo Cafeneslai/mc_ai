@@ -1,0 +1,17 @@
+name: AIMinecraft
+version: '${version}'
+main: com.aiminecraft.AIMinecraftPlugin
+api-version: '1.20'
+description: Autonomous AI that lives in Minecraft
+author: AIMinecraft
+
+commands:
+  ai:
+    description: Control the AI bot
+    usage: /ai <spawn|despawn|start|stop|status>
+    permission: aiminecraft.admin
+
+permissions:
+  aiminecraft.admin:
+    description: Access to AI control commands
+    default: op
